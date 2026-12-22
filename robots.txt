@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin-sb2a2psrd3
+Disallow: /admin-sb2a2psrd3.html
+Disallow: /_pages/
+
+Sitemap: https://1rayanahmed112-lab.github.io/aqim-salat-test/sitemap.xml

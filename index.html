@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تحميل أقم الصلاة — تطبيق مواقيت الصلاة والأذان بدون إنترنت للأندرويد (APK)</title>
+<meta name="description" content="حمّل تطبيق أقم الصلاة مجانًا للأندرويد: مواقيت الصلاة في مدينتك، أذان بجميع الأصوات، قرآن كامل بالتفسير، أذكار وأدعية، واتجاه القبلة — كل ده بدون إنترنت ومن غير إعلانات. الإصدار 1.25.11 · 32.6 ميجا.">
+<meta name="keywords" content="تحميل أقم الصلاة, تطبيق مواقيت الصلاة, أذان بدون إنترنت, مواقيت الصلاة, قرآن كامل, أذكار وأدعية, اتجاه القبلة, APK أندرويد">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#062b23">
+<meta name="author" content="أحمد أبو مالك">
+<link rel="canonical" href="https://1rayanahmed112-lab.github.io/aqim-salat-test/">
+<link rel="icon" href="/icon-3.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon-v2.png">
+<link rel="preload" href="/tajawal-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/tajawal-500.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أقم الصلاة">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="تحميل أقم الصلاة — مواقيت الصلاة والأذان بدون إنترنت">
+<meta property="og:description" content="مواقيت الصلاة الدقيقة، أذان بجميع الأصوات، قرآن كامل بالتفسير، وأذكار وأدعية — بدون إنترنت، مجانًا، ومن غير إعلانات. للأندرويد.">
+<meta property="og:url" content="https://1rayanahmed112-lab.github.io/aqim-salat-test/">
+<meta property="og:image" content="https://1rayanahmed112-lab.github.io/aqim-salat-test/og-v4.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تحميل أقم الصلاة — مواقيت الصلاة والأذان بدون إنترنت">
+<meta name="twitter:description" content="مواقيت الصلاة، أذان بجميع الأصوات، قرآن كامل، أذكار وأدعية — بدون إنترنت ومجانًا للأندرويد.">
+<meta name="twitter:image" content="https://1rayanahmed112-lab.github.io/aqim-salat-test/og-v4.jpg">
+<style>
+@font-face{font-family:"Tajawal";font-style:normal;font-weight:500;font-display:swap;src:url("/tajawal-500.woff2") format("woff2")}
+@font-face{font-family:"Tajawal";font-style:normal;font-weight:700;font-display:swap;src:url("/tajawal-700.woff2") format("woff2")}
+:root{
+  --green-900:#04211a; --green-800:#062b23; --gold:#d9b45a; --gold-soft:#f2d894;
+  --cream:#f7f2e5; --muted:rgba(247,242,229,.66); --line:rgba(217,180,90,.22);
+  --card:rgba(255,255,255,.06); --radius:18px; --shadow:0 18px 44px rgba(0,0,0,.32);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+section[id],#features,#screens,#install,#faq{scroll-margin-top:78px}
+body{margin:0;background:
+    radial-gradient(1100px 620px at 80% -10%,rgba(217,180,90,.10),transparent 60%),
+    radial-gradient(900px 520px at 10% 0%,rgba(15,74,58,.42),transparent 60%),
+    linear-gradient(180deg,#04211a 0%,#073329 34%,#0a3f32 70%,#0b4638 100%);
+  color:var(--cream);font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-weight:500;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-weight:700;line-height:1.3;margin:0}
+h2{font-size:clamp(24px,4.6vw,34px);margin-bottom:10px}
+h3{font-size:clamp(17px,2.6vw,19px)}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;color:var(--gold-soft);
+  border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:rgba(217,180,90,.08)}
+
+/* ===== خلفيات الأقسام (قابلة للتبديل) =====
+   كل قسم بياخد صورة خلفية مستقلة عن طريق المتغير --bg،
+   و--veil هي درجة التعتيم اللي بتحافظ على وضوح النص فوق الصورة.
+   التعديل من SECTION_BG في آخر الصفحة. */
+.hero,.section,.site-foot,.page{--bg:none;--bg-alpha:0;--veil:.62;isolation:isolate}
+[data-bg="1"]{text-shadow:0 2px 14px rgba(0,0,0,.55)}
+[data-bg="1"] .card,[data-bg="1"] .phone,[data-bg="1"] .chip,[data-bg="1"] .cta{text-shadow:none}
+[data-bg="1"] .section-head p,[data-bg="1"] .hero p,[data-bg="1"] .foot-grid p,[data-bg="1"] .copy,[data-bg="1"] .phone figcaption,[data-bg="1"] .chip{color:rgba(250,246,238,.95)}
+@media(min-width:900px){
+  [data-bg="1"].hero::after,[data-bg="1"].section::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+    background:linear-gradient(to left,rgba(4,33,26,.90) 0%,rgba(4,33,26,.62) 52%,rgba(4,33,26,.10) 100%)}
+}
+@media(max-width:899px){
+  [data-bg="1"].hero::after,[data-bg="1"].section::after,[data-bg="1"].site-foot::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+    background:linear-gradient(180deg,rgba(4,33,26,.18) 0%,rgba(4,33,26,.46) 48%,rgba(4,33,26,.78) 100%)}
+}
+.hero::before,.section::before,.site-foot::before,.page::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background-image:linear-gradient(rgba(4,33,26,var(--veil)),rgba(4,33,26,var(--veil))),
+    linear-gradient(180deg,rgba(4,33,26,0) 52%,rgba(4,33,26,.94) 100%);
+  background-size:cover,cover;background-position:center,center;
+  background-repeat:no-repeat;
+  opacity:var(--bg-alpha);transition:opacity .35s ease}
+/* تقليب الخلفيات: طبقات فوق بعض بتتبدل بـfade هادي */
+.bgrot{position:absolute;inset:0;z-index:-2;overflow:hidden;pointer-events:none;background:#04211a;
+  opacity:var(--bg-alpha);transition:opacity .35s ease}
+.bgrot>span{position:absolute;inset:0;background-size:cover;background-position:center;background-repeat:no-repeat;
+  opacity:0;animation-timing-function:linear;animation-iteration-count:infinite;will-change:opacity}
+@media(prefers-reduced-motion:reduce){
+  .bgrot>span{animation:none!important;opacity:0}
+  .bgrot>span:first-child{opacity:1}
+}
+.section{padding:clamp(44px,7vw,76px) 0;position:relative;z-index:1}
+.section-head{max-width:720px;margin:0 auto clamp(26px,4vw,40px);text-align:center}
+.section-head p{margin:10px 0 0;color:var(--muted);font-size:clamp(15px,2.4vw,17px)}
+/* header */
+.site-head{position:sticky;top:0;z-index:50;backdrop-filter:blur(12px);background:rgba(4,33,26,.82);
+  border-bottom:1px solid rgba(217,180,90,.14)}
+.site-head .wrap{display:flex;align-items:center;gap:14px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px}
+.brand img{width:34px;height:34px;border-radius:10px}
+.head-nav{display:none;gap:22px;margin-inline-start:auto;font-size:15px;color:var(--muted)}
+.head-nav a:hover{color:var(--cream)}
+.head-cta{margin-inline-start:auto;padding:10px 18px;border-radius:12px;font-weight:700;font-size:14.5px;
+  color:#08291e;background:linear-gradient(180deg,var(--gold-soft),var(--gold));box-shadow:0 8px 20px rgba(217,180,90,.25)}
+@media(min-width:820px){.head-nav{display:flex}.head-cta{margin-inline-start:0}}
+/* hero */
+.hero{padding:clamp(34px,6vw,64px) 0 clamp(26px,4vw,40px);position:relative;z-index:1}
+.hero-grid{display:grid;gap:clamp(26px,4vw,48px);align-items:center}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.05fr .95fr}}
+.hero-copy{text-align:center}
+@media(min-width:900px){.hero-copy{text-align:right}}
+.hero-icon{width:104px;height:104px;border-radius:26px;margin:0 auto 18px;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.08)}
+@media(min-width:900px){.hero-icon{margin:0 0 18px}}
+h1{font-size:clamp(26px,5.6vw,44px);margin:0 0 14px}
+h1 span{color:var(--gold-soft);display:block;font-size:clamp(19px,3.6vw,26px);margin-top:8px}
+.lead{color:rgba(247,242,229,.86);font-size:clamp(15.5px,2.6vw,18px);margin:0 0 22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 24px}
+@media(min-width:900px){.chips{justify-content:flex-start}}
+.chip{font-size:13.5px;padding:7px 13px;border-radius:999px;border:1px solid var(--line);
+  background:rgba(217,180,90,.07);color:rgba(247,242,229,.86);white-space:nowrap}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:360px;
+  padding:18px 26px;border-radius:16px;font-size:18.5px;font-weight:700;color:#08291e;
+  background:linear-gradient(180deg,var(--gold-soft),var(--gold));
+  box-shadow:0 14px 30px rgba(217,180,90,.26),inset 0 2px 0 rgba(255,255,255,.35);
+  transition:transform .12s ease,box-shadow .12s ease}
+.cta:hover{box-shadow:0 18px 38px rgba(217,180,90,.34),inset 0 2px 0 rgba(255,255,255,.4)}
+.cta:active{transform:scale(.985)}
+.cta svg{width:21px;height:21px;flex:0 0 auto}
+.cta[hidden]{display:none!important}
+.cta-row{display:flex;flex-direction:column;align-items:center;gap:12px}
+@media(min-width:900px){.cta-row{align-items:flex-start}}
+.cta-alt{font-size:14.5px;color:var(--muted);border-bottom:1px dashed rgba(247,242,229,.3);padding-bottom:2px}
+.meta{font-size:13.5px;color:var(--muted);margin:14px 0 0}
+.dlcount{margin:6px 0 0;font-size:13.5px;color:var(--muted)}
+.dlcount[hidden]{display:none}
+.iosnote{width:100%;max-width:380px;margin:20px auto 0;padding:16px 18px;border-radius:16px;
+  border:1px solid rgba(217,180,90,.4);background:rgba(217,180,90,.09);font-size:14.5px;line-height:1.85;text-align:right}
+.iosnote p{margin:0}
+.iosnote p+p{margin-top:8px}
+.iosnote strong{display:block;color:var(--gold-soft);font-size:15.5px;margin-bottom:2px}
+@media(min-width:900px){.iosnote{margin-inline-start:0}}
+/* phone frame */
+.wide-shot{margin:22px auto 0;max-width:780px;border-radius:22px;overflow:hidden;
+  border:1px solid rgba(217,180,90,.34);background:#062a22;box-shadow:0 18px 44px rgba(0,0,0,.35)}
+.wide-shot img{display:block;width:100%;height:auto}
+.wide-shot figcaption{padding:12px 16px;text-align:center;font-size:15px;color:rgba(250,246,238,.95);
+  border-top:1px solid rgba(217,180,90,.18)}
+.phones{display:flex;gap:14px;overflow-x:auto;padding:6px 4px 18px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.phones::-webkit-scrollbar{height:6px}
+.phones::-webkit-scrollbar-thumb{background:rgba(217,180,90,.3);border-radius:99px}
+.phone{flex:0 0 auto;width:min(64vw,210px);scroll-snap-align:center;border-radius:24px;overflow:hidden;
+  border:1px solid rgba(217,180,90,.28);background:#062b23;box-shadow:var(--shadow)}
+.phone img{width:100%;height:auto}
+.phone figcaption{font-size:12.5px;color:var(--muted);text-align:center;padding:8px 6px 10px}
+@media(min-width:820px){.phones{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;overflow:visible}
+@media(min-width:1000px){.phones{grid-template-columns:repeat(6,1fr);gap:14px}}.phone{width:auto}}
+/* features */
+.grid{display:grid;gap:14px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:960px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{padding:20px 18px;border-radius:var(--radius);background:var(--card);border:1px solid rgba(255,255,255,.07);
+  transition:transform .15s ease,border-color .15s ease,background .15s ease}
+.card:hover{transform:translateY(-3px);border-color:rgba(217,180,90,.35);background:rgba(217,180,90,.06)}
+.card .ico{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;margin-bottom:12px;
+  background:rgba(217,180,90,.12);border:1px solid rgba(217,180,90,.25)}
+.card .ico svg{width:22px;height:22px;stroke:var(--gold-soft);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.card h3{margin:0 0 6px;font-size:16.5px}
+.card p{margin:0;font-size:14px;color:var(--muted);line-height:1.7}
+/* steps */
+.steps{display:grid;gap:14px;counter-reset:s}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{position:relative;padding:22px 18px 18px;border-radius:var(--radius);background:var(--card);
+  border:1px solid rgba(255,255,255,.07)}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-14px;inset-inline-start:18px;
+  width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:14px;font-weight:700;
+  color:#08291e;background:linear-gradient(180deg,var(--gold-soft),var(--gold))}
+.step h3{margin:8px 0 6px;font-size:16px}
+.step p{margin:0;font-size:14px;color:var(--muted)}
+/* faq */
+.faq{max-width:820px;margin:0 auto}
+.faq details{border:1px solid rgba(255,255,255,.08);border-radius:14px;background:var(--card);
+  padding:0 18px;margin-bottom:10px;overflow:hidden}
+.faq details[open]{border-color:rgba(217,180,90,.3);background:rgba(217,180,90,.06)}
+.faq summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:700;font-size:15.5px;display:flex;
+  align-items:center;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--gold-soft);font-size:20px;font-weight:700;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq .a{padding:0 0 16px;color:var(--muted);font-size:14.5px}
+.faq .a p{margin:0 0 8px}
+/* footer */
+.site-foot{border-top:1px solid rgba(217,180,90,.16);padding:34px 0 40px;margin-top:20px;position:relative;z-index:1}
+.foot-grid{display:grid;gap:22px}
+@media(min-width:760px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr}}
+.foot-grid h3{font-size:15px;margin:0 0 10px;color:var(--gold-soft)}
+.foot-grid a,.foot-grid p{color:var(--muted);font-size:14px;margin:0 0 6px}
+.foot-grid a:hover{color:var(--cream)}
+.copy{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.07);
+  font-size:13px;color:rgba(247,242,229,.5);text-align:center}
+.center{text-align:center}
+.btn-ghost{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:12px;font-size:14.5px;
+  font-weight:700;border:1px solid rgba(217,180,90,.4);color:var(--gold-soft);background:rgba(217,180,90,.06)}
+.btn-ghost:hover{background:rgba(217,180,90,.12)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/icon-3.png" alt="أيقونة تطبيق أقم الصلاة" width="34" height="34">أقم الصلاة</a>
+    <nav class="head-nav" aria-label="أقسام الصفحة">
+      <a href="#features">المميزات</a>
+      <a href="#screens">صور التطبيق</a>
+      <a href="#install">التثبيت</a>
+      <a href="#faq">أسئلة شائعة</a>
+    </nav>
+    <a class="head-cta" href="https://aqim-salat-download.pages.dev/api/download?v=1.25.11" download="Aqim-Salat-latest.apk">تحميل التطبيق</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <img class="hero-icon" src="/icon-3.png" alt="أيقونة تطبيق أقم الصلاة" width="104" height="104">
+      <h1>تحميل تطبيق أقم الصلاة<span>مواقيت الصلاة والأذان بدون إنترنت</span></h1>
+      <p class="lead">مواقيت الصلاة الدقيقة، والأذان بجميع الأصوات، والقرآن كامل بالتفسير، والأذكار والأدعية والأحاديث — كل ده بدون إنترنت، مجانًا، ومن غير إعلانات.</p>
+      <div class="chips">
+        <span class="chip">أندرويد · ملف APK</span>
+        <span class="chip">الإصدار 1.25.11</span>
+        <span class="chip">32.6 ميجا</span>
+        <span class="chip">مجاني بالكامل</span>
+      </div>
+      <div class="cta-row">
+        <a class="cta" href="https://aqim-salat-download.pages.dev/api/download?v=1.25.11" download="Aqim-Salat-latest.apk" aria-label="تحميل آخر نسخة من تطبيق أقم الصلاة">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>
+          <span>حمّل آخر نسخة</span>
+        </a>
+        <a class="cta-alt" href="#install">طريقة التثبيت خطوة بخطوة</a>
+      </div>
+      <p class="meta">تحميل مباشر من الموقع، من غير متجر تطبيقات · الإصدار 1.25.11 · 32.6 ميجا</p>
+      <p class="dlcount" id="dlCount" hidden></p>
+      <div class="iosnote" id="iosNote" hidden>
+        <p><strong>التطبيق دلوقتي على أندرويد بس.</strong></p>
+        <p>لو فتحت اللينك من آيفون، الملف مش هيتثبّت، لأن الآيفون مش بيدعم النوع ده من الملفات.</p>
+        <p>ونسخة الآيفون شغالين عليها.</p>
+        <p>افتح اللينك من موبايل أندرويد وهتلاقي التطبيق جاهز.</p>
+      </div>
+    </div>
+    <div>
+      <figure class="phone" style="margin:0 auto;max-width:250px">
+        <img src="/img/app-home.jpg" alt="الشاشة الرئيسية لتطبيق أقم الصلاة: مواقيت الصلاة والوقت المتبقي للصلاة القادمة" width="420" height="909" fetchpriority="high">
+        <figcaption>شاشة التطبيق الرئيسية</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+<section class="section" id="screens">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">من جوه التطبيق</span>
+      <h2>شوف التطبيق قبل ما تحمّله</h2>
+      <p>لقطات حقيقية من شاشات التطبيق — المواقيت، القرآن، الأذكار، المسبحة، والمزيد.</p>
+    </div>
+    <div class="phones">
+      <figure class="phone"><img src="/img/app-home.jpg" alt="شاشة مواقيت الصلاة في تطبيق أقم الصلاة" width="420" height="909" loading="lazy"><figcaption>المواقيت والعدّاد</figcaption></figure>
+      <figure class="phone"><img src="/img/app-quran.jpg" alt="فهرس سور القرآن الكريم في تطبيق أقم الصلاة" width="420" height="909" loading="lazy"><figcaption>القرآن الكريم</figcaption></figure>
+      <figure class="phone"><img src="/img/app-athkar.jpg" alt="شاشة الأذكار اليومية في تطبيق أقم الصلاة" width="420" height="909" loading="lazy"><figcaption>الأذكار اليومية</figcaption></figure>
+      <figure class="phone"><img src="/img/app-tasbih.jpg" alt="شاشة المسبحة الإلكترونية في تطبيق أقم الصلاة" width="420" height="909" loading="lazy"><figcaption>المسبحة</figcaption></figure>
+      <figure class="phone"><img src="/img/app-more.jpg" alt="شاشة المزيد ومنبّه الفجر في تطبيق أقم الصلاة" width="420" height="909" loading="lazy"><figcaption>منبّه الفجر والمزيد</figcaption></figure>
+      <figure class="phone"><img src="/img/screen-cream.jpg" alt="الوضع الفاتح من شاشة مواقيت الصلاة في تطبيق أقم الصلاة" width="420" height="794" loading="lazy"><figcaption>الوضع الفاتح</figcaption></figure>
+    </div>
+    <figure class="wide-shot"><img src="/img/salah-wide.webp" alt="شاشة الصلاة على النبي والعدّاد اليومي في تطبيق أقم الصلاة" width="1000" height="652" loading="lazy"><figcaption>الصلاة على النبي — عدّاد يومي</figcaption></figure>
+  </div>
+</section>
+
+<section class="section" id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">المميزات</span>
+      <h2>كل اللي محتاجه في يومك، في تطبيق واحد</h2>
+      <p>تطبيق إسلامي متكامل، شغّال من غير إنترنت بعد التحميل.</p>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>مواقيت الصلاة الدقيقة</h3><p>الفجر والظهر والعصر والمغرب والعشاء، محسوبة على موقعك وبتوقيت بلدك.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M6 9v6l4-3z"/><path d="M13 8c2 1.5 2 6.5 0 8"/><path d="M16.5 5.5c3.5 3 3.5 10 0 13"/></svg></div>
+        <h3>أذان بجميع الأصوات</h3><p>اختار صوت المؤذن اللي يريحك، والأذان يشتغل في وقته حتى لو التطبيق مقفول.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 4a6 6 0 0 0-6 6v3l-2 3h16l-2-3V10a6 6 0 0 0-6-6z"/><path d="M10 19a2 2 0 0 0 4 0"/></svg></div>
+        <h3>منبّه فجر مختلف</h3><p>موعد تختاره وترتيب أرقام لإيقاف الرنين — تصحى وتصحى صح.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H19v3H6.5"/></svg></div>
+        <h3>القرآن الكريم كامل</h3><p>المصحف بالتفسير الميسر، وتلاوة ١٨ قارئ، وتابع بيه ختمتك.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="m12 3 7 4v5c0 4-3 7-7 9-4-2-7-5-7-9V7z"/><path d="m9.5 12 1.8 1.8L15 10"/></svg></div>
+        <h3>اتجاه القبلة</h3><p>بوصلة بتوريك اتجاه الكعبة من المكان اللي انت فيه.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M20 4C13 5 8 8 6 14l-2 6 6-2c6-2 9-7 10-14z"/><path d="M9 15c2-4 4-6 7-8"/></svg></div>
+        <h3>الأذكار والأدعية</h3><p>أذكار الصباح والمساء وأذكار اليوم، وأدعية وأحاديث في مكان واحد.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 4 3 8l9 4 9-4z"/><path d="M7 10v5c0 2 2.5 3 5 3s5-1 5-3v-5"/></svg></div>
+        <h3>تحفيظ جزء عم للأطفال</h3><p>تحفيظ وأسئلة دينية وتحديات إيمانية تشجّع الأطفال على التعلم.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg></div>
+        <h3>امساكية رمضان وتذكيرات</h3><p>إمساكية رمضان، وتذكير بسورة الكهف يوم الجمعة، والصيام، والصلاة على النبي.</p></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="install">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">التثبيت</span>
+      <h2>تثبيت التطبيق في ٣ خطوات</h2>
+      <p>ملف APK مباشر — مش محتاج متجر تطبيقات، ومش محتاج حساب.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>حمّل الملف</h3><p>اضغط «حمّل آخر نسخة» في أول الصفحة، والتحميل هيبدأ على طول.</p></div>
+      <div class="step"><h3>اسمح بالتثبيت</h3><p>لو أندرويد سألك، اسمح للمتصفح إنه يثبّت التطبيقات من مصادر غير معروفة — مرة واحدة بس.</p></div>
+      <div class="step"><h3>افتح واختار مدينتك</h3><p>افتح الملف واضغط «تثبيت»، وبعدها اختار مدينتك وصوت المؤذن. خلاص.</p></div>
+    </div>
+    <p class="center" style="margin-top:26px"><a class="btn-ghost" href="/install/">الشرح بالتفصيل لكل ماركة موبايل ←</a></p>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">أسئلة شائعة</span>
+      <h2>أسئلة بتتكرر كتير</h2>
+    </div>
+    <div class="faq">
+      <details><summary>هل التطبيق مجاني فعلًا؟</summary><div class="a"><p>آه، التطبيق مجاني بالكامل، من غير إعلانات ومن غير اشتراكات ومن غير مشتريات جوه التطبيق.</p></div></details>
+      <details><summary>هل التطبيق بيشتغل من غير إنترنت؟</summary><div class="a"><p>آه، مواقيت الصلاة والأذان والأذكار شغالين من غير نت بعد التحميل الأول، والقرآن بيتقرا من غير نت كمان.</p></div></details>
+      <details><summary>هل محتاج حساب أو تسجيل؟</summary><div class="a"><p>لا، مفيش تسجيل ولا حساب ولا بيانات شخصية، بتفتح التطبيق وبتستخدمه على طول.</p></div></details>
+      <details><summary>إزاي أحمّل التطبيق من غير متجر؟</summary><div class="a"><p>التحميل من الصفحة دي مباشرة: بتضغط الزر، الملف بينزل على تليفونك، وبعدها بتثبّته من إشعار التحميل. مفيش حاجة تروح لمتجر تطبيقات.</p></div></details>
+      <details><summary>التطبيق بيشتغل على أنهي أجهزة؟</summary><div class="a"><p>التطبيق لأجهزة أندرويد، وبيتحمّل كملف APK. لو معاك آيفون، الملف مش هيتثبّت عندك.</p></div></details>
+      <details><summary>إزاي أعرف إن عندي آخر إصدار؟</summary><div class="a"><p>الإصدار الحالي على الموقع هو 1.25.11. التطبيق نفسه بيفحص التحديثات ويقولك لو فيه نسخة أحدث.</p></div></details>
+    </div>
+    <p class="center" style="margin-top:26px"><a class="btn-ghost" href="/faq/">الأسئلة الشائعة بالتفصيل ←</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>أقم الصلاة</h3>
+        <p>تطبيق إسلامي متكامل: مواقيت الصلاة، الأذان، القرآن، الأذكار، والقبلة — من إعداد أحمد أبو مالك.</p>
+      </div>
+      <div>
+        <h3>الصفحات</h3>
+        <p><a href="/install/">طريقة التثبيت</a></p>
+        <p><a href="/faq/">الأسئلة الشائعة</a></p>
+        <p><a href="/privacy/">سياسة الخصوصية</a></p>
+      </div>
+      <div>
+        <h3>تواصل</h3>
+        <p><a href="mailto:ahmedggg546@gmail.com">ahmedggg546@gmail.com</a></p>
+        <p><a href="https://aqim-salat-download.pages.dev/api/download?v=1.25.11" download="Aqim-Salat-latest.apk">تحميل التطبيق</a></p>
+      </div>
+    </div>
+    <p class="copy">صدقة جارية، لا تنسوني من الدعاء · © <span id="yr">2026</span></p>
+  </div>
+</footer>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"MobileApplication","name":"أقم الصلاة","alternateName":"Aqim Salat","operatingSystem":"Android","applicationCategory":"LifestyleApplication","applicationSubCategory":"مواقيت الصلاة والأذان","inLanguage":"ar","softwareVersion":"1.25.11","fileFormat":"APK","fileSize":"32.6MB","datePublished":"2026-12-22","downloadUrl":"https://1rayanahmed112-lab.github.io/aqim-salat-test/api/download?v=1.25.11","installUrl":"https://1rayanahmed112-lab.github.io/aqim-salat-test/","image":"https://1rayanahmed112-lab.github.io/aqim-salat-test/icon-3.png","screenshot":["https://1rayanahmed112-lab.github.io/aqim-salat-test/img/app-home.jpg","https://1rayanahmed112-lab.github.io/aqim-salat-test/img/app-quran.jpg","https://1rayanahmed112-lab.github.io/aqim-salat-test/img/app-athkar.jpg"],"description":"تطبيق إسلامي متكامل: مواقيت الصلاة، أذان بجميع الأصوات، قرآن كامل بالتفسير، أذكار وأدعية، واتجاه القبلة — بدون إنترنت ومن غير إعلانات.","author":{"@type":"Person","name":"أحمد أبو مالك"},"offers":{"@type":"Offer","price":"0","priceCurrency":"EGP","availability":"https://schema.org/InStock"},"featureList":["مواقيت الصلاة الدقيقة","أذان بجميع الأصوات","القرآن الكريم بالتفسير","الأذكار والأدعية","اتجاه القبلة","منبّه الفجر","يعمل بدون إنترنت","مجاني بدون إعلانات"]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"هل التطبيق مجاني فعلًا؟","acceptedAnswer":{"@type":"Answer","text":"آه، التطبيق مجاني بالكامل، من غير إعلانات ومن غير اشتراكات ومن غير مشتريات جوه التطبيق."}},
+{"@type":"Question","name":"هل التطبيق بيشتغل من غير إنترنت؟","acceptedAnswer":{"@type":"Answer","text":"آه، مواقيت الصلاة والأذان والأذكار شغالين من غير نت بعد التحميل الأول، والقرآن بيتقرا من غير نت كمان."}},
+{"@type":"Question","name":"هل محتاج حساب أو تسجيل؟","acceptedAnswer":{"@type":"Answer","text":"لا، مفيش تسجيل ولا حساب ولا بيانات شخصية، بتفتح التطبيق وبتستخدمه على طول."}},
+{"@type":"Question","name":"إزاي أحمّل التطبيق من غير متجر؟","acceptedAnswer":{"@type":"Answer","text":"التحميل من الصفحة دي مباشرة: بتضغط الزر، الملف بينزل على تليفونك، وبعدها بتثبّته من إشعار التحميل."}},
+{"@type":"Question","name":"التطبيق بيشتغل على أنهي أجهزة؟","acceptedAnswer":{"@type":"Answer","text":"التطبيق لأجهزة أندرويد، وبيتحمّل كملف APK."}}]},
+{"@type":"WebSite","name":"أقم الصلاة","url":"https://1rayanahmed112-lab.github.io/aqim-salat-test/","inLanguage":"ar"}
+]}
+</script>
+
+<script>
+/* ===== خلفيات الأقسام: حط رابط الصورة بين العلامتين ===== */
+const SECTION_BG = {
+  hero:     { srcs: ['/img/bg-hero.webp', '/img/bg-mosque.webp', '/img/bg-arch.webp'], veil: 0.77, secs: 7 },
+  screens:  { srcs: ['/img/bg-arch.webp', '/img/bg-mosque.webp'],                      veil: 0.86, secs: 8 },
+  features: { srcs: ['/img/bg-mosque.webp', '/img/bg-arch.webp'],                      veil: 0.82, secs: 8 },
+  install:  null,
+  faq:      null,
+  foot:     { srcs: ['/img/bg-hero.webp'],                                             veil: 0.96, secs: 0 }
+};
+(function () {
+  const map = { hero: '.hero', screens: '#screens', features: '#features', install: '#install', faq: '#faq', foot: '.site-foot' };
+  const FADE = 1.2; /* ثواني التلاشي بين صورة والتانية */
+  let kf = '', uid = 0;
+  for (const k in map) {
+    const cfg = SECTION_BG[k];
+    if (!cfg || !cfg.srcs || !cfg.srcs.length) continue;
+    const el = document.querySelector(map[k]);
+    if (!el) continue;
+    if (cfg.veil != null) el.style.setProperty('--veil', String(cfg.veil));
+    el.style.setProperty('--bg-alpha', '1');
+    el.setAttribute('data-bg', '1');
+    const rot = document.createElement('div');
+    rot.className = 'bgrot';
+    rot.setAttribute('aria-hidden', 'true');
+    const n = cfg.srcs.length;
+    const cyc = Math.max(2, (cfg.secs || 8)) * n;
+    const fp = 100 * FADE / cyc;
+    const sp = 100 / n;
+    cfg.srcs.forEach(function (src, i) {
+      const s = document.createElement('span');
+      s.style.backgroundImage = 'url("' + src + '")';
+      if (n > 1) {
+        const name = 'bgfade' + (++uid);
+        kf += '@keyframes ' + name + '{0%{opacity:0}' + fp.toFixed(2) + '%{opacity:1}' +
+              sp.toFixed(2) + '%{opacity:1}' + (sp + fp).toFixed(2) + '%{opacity:0}100%{opacity:0}}';
+        s.style.animationName = name;
+        s.style.animationDuration = cyc + 's';
+        s.style.animationDelay = (i * sp * cyc / 100) + 's';
+      } else {
+        s.style.opacity = '1';
+      }
+      rot.appendChild(s);
+    });
+    el.insertBefore(rot, el.firstChild);
+  }
+  if (kf) { const st = document.createElement('style'); st.textContent = kf; document.head.appendChild(st); }
+})();
+</script>
+<script>
+(function(){
+  try{
+    var ua = navigator.userAgent || '';
+    var iOS = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    if(iOS){
+      var note = document.getElementById('iosNote');
+      if(note) note.hidden = false;
+      var ctas = document.getElementsByClassName('cta');
+      for(var i=0;i<ctas.length;i++){ ctas[i].setAttribute('hidden',''); }
+    }
+  }catch(e){}
+})();
+(function(){
+  try{
+    var y = document.getElementById('yr');
+    if(y) y.textContent = new Date().getFullYear();
+  }catch(e){}
+})();
+(function(){
+  try{
+    fetch('/api/stats',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(d){
+      var n = d && Number(d.total);
+      if(!isFinite(n) || n<=0) return;
+      var e = document.getElementById('dlCount');
+      if(!e) return;
+      e.textContent = n.toLocaleString('ar-EG') + ' تحميل';
+      e.hidden = false;
+    }).catch(function(){});
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
